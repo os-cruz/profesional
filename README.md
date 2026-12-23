@@ -25,7 +25,9 @@ Sigo siendo el mismo, pero ya no estoy en el mismo lugar.
 Y eso, para mí, significa muchísimo.
 
 
-![Uploading image.png…]()
+
+
+<img width="2732" height="768" alt="image" src="https://github.com/user-attachments/assets/2f833858-fcd3-4f14-9895-54a27b5dcaa3" />
 
 
 

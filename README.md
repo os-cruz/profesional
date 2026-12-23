@@ -2,6 +2,7 @@
 
 
 **"Sigo siendo el mismo, pero ya no estoy en el mismo lugar."**
+![Uploading image.png…]()
 
 
 ¿Se acuerdan de aquel yo al que vieron pasar por momentos difíciles? ¿Al que vieron sin dinero, con problemas y tratando de salir adelante durante esos últimos años?

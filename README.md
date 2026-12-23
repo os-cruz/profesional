@@ -3,26 +3,22 @@
 
 **"Sigo siendo el mismo, pero ya no estoy en el mismo lugar."**
 
+Sigo siendo el mismo de siempre.
 
-¿Se acuerdan de aquel yo al que vieron pasar por momentos difíciles? ¿Al que vieron sin dinero, con problemas y tratando de salir adelante durante esos últimos años?
+Aquel que durante años tuvo dificultades económicas, personales y profesionales. Aquel que tuvo que aprender muchas cosas por su cuenta, investigar, equivocarse, volver a intentarlo y buscar oportunidades donde no necesariamente las había.
 
-Bueno, sigo siendo el mismo.
+Gran parte de mi preparación ha sido autodidacta. He aprendido investigando, experimentando, utilizando herramientas de inteligencia artificial, recorriendo GitHub, desarrollando proyectos y enfrentándome a problemas reales. No todo ha sido sencillo, pero tampoco he dejado de aprender.
 
-La diferencia es que hoy puedo mirar hacia atrás y reconocer que todo aquel esfuerzo que hice, muchas veces sin reconocimiento, sin compensación y sin el apoyo que quizá esperaba, no fue en vano.
+Hoy estoy en una etapa diferente. Tengo una oportunidad laboral que valoro y que no considero algo que simplemente me llegó de la nada.
 
-Decidí tomar cada dificultad como parte de mi crecimiento personal y profesional. Aprendí, trabajé, me preparé y seguí avanzando, incluso cuando no había nadie motivándome o diciéndome que iba a valer la pena.
+No sé qué tan lejos pueda llegar, ni cuánto tiempo permanezcan las circunstancias actuales. Lo que sí sé es que estoy dispuesto a esforzarme como corresponda. Si el camino resulta difícil, muy bien. Estoy dispuesto a aprender lo que haga falta.
 
-Mi motivación fue confiar en mí mismo y tener la certeza de que, tarde o temprano, todo ese esfuerzo tendría un propósito.
+No necesito presumir lo que tengo, compararme con lo que tienen los demás ni hacer menos el esfuerzo de nadie. Sigo siendo humilde, ayudando cuando puedo y porque quiero, no porque tenga que demostrar algo o esperar un beneficio a cambio.
 
-Hoy estoy más tranquilo, resolviendo mis problemas y viendo los resultados de muchas cosas por las que trabajé en silencio.
+También tengo fe. Creo que existe un Dios y espero sinceramente que todo aquello que hice bien, todo el esfuerzo que puse cuando las cosas no estaban a mi favor, tenga un propósito y finalmente se vea reflejado en una vida más estable y en una remuneración digna por mi trabajo.
 
-No fue suerte. No fue que alguien viniera a rescatarme. Tampoco fue cuestión de esperar a que las circunstancias cambiaran.
+No espero que la vida me deba algo. Simplemente espero que tanto esfuerzo haya valido la pena.
 
-Fui yo, mi constancia, mis decisiones y todo lo que hice incluso cuando nadie estaba mirando.
+Y si algo tengo claro, es que no pienso dejar de crecer.
 
-Sigo siendo el mismo, pero ya no estoy en el mismo lugar.
-
-Y eso, para mí, significa muchísimo.
-
-
-
+Sigo siendo el mismo, pero ahora tengo la oportunidad de demostrarme hasta dónde puedo llegar.
